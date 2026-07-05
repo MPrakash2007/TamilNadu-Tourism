@@ -1,0 +1,99 @@
+@import "./variables.css";
+
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:"Poppins",sans-serif;
+}
+
+html{
+
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#f8fafc;
+
+    color:var(--text-dark);
+
+    overflow-x:hidden;
+}
+
+img{
+
+    display:block;
+
+    max-width:100%;
+}
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+}
+
+button{
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+    transition:.3s;
+}
+
+main{
+
+    min-height:100vh;
+
+    padding-top:80px;
+}
+
+/* ===========================
+   COMMON PAGE HEADER
+=========================== */
+
+.page-header{
+
+    text-align:center;
+
+    margin-bottom:50px;
+}
+
+.page-header h1{
+
+    font-size:48px;
+
+    color:var(--text-dark);
+
+    margin-bottom:20px;
+}
+
+.page-header p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    color:var(--text-light);
+
+    line-height:1.8;
+
+    font-size:18px;
+}
+
+.active{
+
+    color:var(--primary-color)!important;
+}

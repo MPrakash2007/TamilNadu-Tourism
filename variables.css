@@ -1,0 +1,26 @@
+:root {
+
+  /* Primary Colors */
+  --primary-color: #0B6E4F;
+  --secondary-color: #F4A261;
+
+  /* Text Colors */
+  --text-dark: #1F2937;
+  --text-light: #6B7280;
+
+  /* Background */
+  --background: #F8FAFC;
+  --white: #FFFFFF;
+
+  /* Border */
+  --border-color: #E5E7EB;
+
+  /* Shadow */
+  --shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+  /* Border Radius */
+  --radius: 12px;
+
+  /* Transition */
+  --transition: 0.3s ease;
+}

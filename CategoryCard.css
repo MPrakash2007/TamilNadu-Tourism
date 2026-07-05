@@ -1,0 +1,99 @@
+.category-card{
+
+    background:#ffffff;
+
+    padding:35px 25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:all .4s ease;
+
+    cursor:pointer;
+
+    overflow:hidden;
+}
+
+.category-card:hover{
+
+    transform:translateY(-10px);
+
+    background:var(--primary-color);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.18);
+}
+
+.category-icon-wrapper{
+
+    width:85px;
+
+    height:85px;
+
+    margin:0 auto 25px;
+
+    border-radius:50%;
+
+    background:#eef7f5;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.4s;
+}
+
+.category-card:hover .category-icon-wrapper{
+
+    background:rgba(255,255,255,.2);
+}
+
+.category-icon{
+
+    font-size:42px;
+
+    color:var(--secondary-color);
+
+    transition:.4s;
+}
+
+.category-card:hover .category-icon{
+
+    color:white;
+
+    transform:scale(1.15);
+}
+
+.category-card h3{
+
+    font-size:24px;
+
+    color:var(--text-dark);
+
+    margin-bottom:15px;
+
+    transition:.3s;
+}
+
+.category-card:hover h3{
+
+    color:white;
+}
+
+.category-card p{
+
+    color:var(--text-light);
+
+    line-height:1.7;
+
+    transition:.3s;
+}
+
+.category-card:hover p{
+
+    color:white;
+}

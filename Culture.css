@@ -1,0 +1,20 @@
+.culture{
+
+    padding:20px 0;
+}
+
+.culture-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+}
+
+.no-culture{
+
+    text-align:center;
+
+    padding:80px 20px;
+}

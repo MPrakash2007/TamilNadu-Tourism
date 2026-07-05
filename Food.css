@@ -1,0 +1,22 @@
+.food{
+    padding:90px 8%;
+    background:#f8fafc;
+}
+
+.food h2{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.food-subtitle{
+    text-align:center;
+    color:var(--text-light);
+    margin-bottom:60px;
+}
+
+.food-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
