@@ -1,0 +1,46 @@
+.featured-destinations{
+
+    padding:90px 8%;
+
+    background:#ffffff;
+}
+
+.featured-container{
+
+    max-width:1200px;
+
+    margin:auto;
+}
+
+.featured-destinations h2{
+
+    text-align:center;
+
+    font-size:42px;
+
+    color:var(--text-dark);
+
+    margin-bottom:20px;
+}
+
+.featured-description{
+
+    text-align:center;
+
+    color:var(--text-light);
+
+    max-width:700px;
+
+    margin:0 auto 60px;
+
+    line-height:1.7;
+}
+
+.destinations-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+}
