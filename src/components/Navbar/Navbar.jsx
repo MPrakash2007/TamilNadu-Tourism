@@ -1,65 +1,84 @@
+import { useState } from "react";
 import { NavLink } from "react-router-dom";
+import { FaBars, FaTimes } from "react-icons/fa";
+
 import "./Navbar.css";
 
-import logo from "../../assets/images/logo/logo.png";
-
 function Navbar() {
+
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const closeMenu = () => setMenuOpen(false);
+
   return (
-    <header className="navbar">
+
+    <nav className="navbar">
+
+      {/* Logo */}
 
       <div className="logo">
 
-        <img src={logo} alt="Tamil Nadu Tourism Logo" />
+        <img src="/logo.png" alt="logo" />
 
         <span>Tamil Nadu Tourism</span>
 
       </div>
 
-      <nav>
+      {/* Mobile Menu Icon */}
 
-        <ul className="nav-links">
+      <div
+        className="menu-icon"
+        onClick={() => setMenuOpen(!menuOpen)}
+      >
 
-          <li>
-            <NavLink to="/" end>
-              Home
-            </NavLink>
-          </li>
+        {menuOpen ? <FaTimes /> : <FaBars />}
 
-          <li>
-            <NavLink to="/destinations">
-              Destinations
-            </NavLink>
-          </li>
+      </div>
 
-          <li>
-            <NavLink to="/food">
-              Food
-            </NavLink>
-          </li>
+      {/* Navigation */}
 
-          <li>
-            <NavLink to="/culture">
-              Culture
-            </NavLink>
-          </li>
+      <ul className={`nav-links ${menuOpen ? "active" : ""}`}>
 
-          <li>
-            <NavLink to="/gallery">
-              Gallery
-            </NavLink>
-          </li>
+        <li>
+          <NavLink to="/" end onClick={closeMenu}>
+            Home
+          </NavLink>
+        </li>
 
-          <li>
-            <NavLink to="/contact">
-              Contact
-            </NavLink>
-          </li>
+        <li>
+          <NavLink to="/destinations" onClick={closeMenu}>
+            Destinations
+          </NavLink>
+        </li>
 
-        </ul>
+        <li>
+          <NavLink to="/food" onClick={closeMenu}>
+            Food
+          </NavLink>
+        </li>
 
-      </nav>
+        <li>
+          <NavLink to="/culture" onClick={closeMenu}>
+            Culture
+          </NavLink>
+        </li>
 
-    </header>
+        <li>
+          <NavLink to="/gallery" onClick={closeMenu}>
+            Gallery
+          </NavLink>
+        </li>
+
+        <li>
+          <NavLink to="/contact" onClick={closeMenu}>
+            Contact
+          </NavLink>
+        </li>
+
+      </ul>
+
+    </nav>
+
   );
 }
 

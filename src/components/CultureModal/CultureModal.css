@@ -132,3 +132,64 @@
 
     margin-bottom:12px;
 }
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.culture-modal{
+
+    width:95%;
+
+    max-height:90vh;
+}
+
+.culture-modal-image{
+
+    height:220px;
+}
+
+.culture-modal-content{
+
+    padding:20px;
+}
+
+.culture-modal-content h2{
+
+    font-size:28px;
+}
+
+.culture-modal-content p{
+
+    font-size:15px;
+}
+
+.culture-close-btn{
+
+    width:38px;
+
+    height:38px;
+
+    font-size:24px;
+}
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media(max-width:480px){
+
+.culture-modal-image{
+
+    height:180px;
+}
+
+.culture-modal-content h2{
+
+    font-size:24px;
+}
+
+}

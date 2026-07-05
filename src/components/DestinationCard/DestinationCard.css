@@ -168,3 +168,58 @@
 .star-icon {
     color: #FFD700;
 }
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.destination-card{
+
+    width:100%;
+}
+
+.card-image img{
+
+    height:220px;
+}
+
+.card-content{
+
+    padding:20px;
+}
+
+.card-content h2{
+
+    font-size:24px;
+}
+
+.description{
+
+    font-size:15px;
+}
+
+.card-content button{
+
+    padding:13px;
+}
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media(max-width:480px){
+
+.card-image img{
+
+    height:200px;
+}
+
+.card-content h2{
+
+    font-size:22px;
+}
+
+}

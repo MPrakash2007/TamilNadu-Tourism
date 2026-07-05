@@ -89,3 +89,58 @@
 
     background:var(--secondary-color);
 }
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.food-card{
+
+    width:100%;
+}
+
+.food-card img{
+
+    height:220px;
+}
+
+.food-content{
+
+    padding:20px;
+}
+
+.food-content h3{
+
+    font-size:24px;
+}
+
+.food-content p{
+
+    font-size:15px;
+}
+
+.food-content button{
+
+    padding:13px;
+}
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media(max-width:480px){
+
+.food-card img{
+
+    height:200px;
+}
+
+.food-content h3{
+
+    font-size:22px;
+}
+
+}

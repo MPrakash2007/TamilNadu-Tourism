@@ -70,3 +70,68 @@
 
     font-weight:600;
 }
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.gallery-card{
+
+    width:100%;
+}
+
+.gallery-card img{
+
+    height:220px;
+}
+
+.overlay{
+
+    opacity:1;
+
+    padding:18px;
+}
+
+.overlay h3{
+
+    font-size:20px;
+}
+
+.overlay p{
+
+    font-size:14px;
+}
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media(max-width:480px){
+
+.gallery-card img{
+
+    height:200px;
+}
+
+.overlay{
+
+    padding:15px;
+}
+
+.overlay h3{
+
+    font-size:18px;
+}
+
+}
+@media(max-width:768px){
+
+.overlay{
+
+    opacity:1;
+}
+
+}

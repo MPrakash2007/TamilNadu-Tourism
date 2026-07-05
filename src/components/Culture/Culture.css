@@ -18,3 +18,42 @@
 
     padding:80px 20px;
 }
+/* ===========================
+   TABLET
+=========================== */
+
+@media(max-width:992px){
+
+.culture-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+}
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.culture{
+
+    padding:20px 0;
+}
+
+.culture-grid{
+
+    grid-template-columns:1fr;
+
+    gap:20px;
+}
+
+.no-culture{
+
+    padding:50px 20px;
+}
+
+}

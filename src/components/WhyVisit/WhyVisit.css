@@ -111,3 +111,83 @@
         font-size:48px;
     }
 }
+/* ===========================
+   TABLET
+=========================== */
+
+@media (max-width: 992px){
+
+    .why-visit{
+
+        padding:70px 6%;
+    }
+
+    .why-visit h2{
+
+        font-size:36px;
+    }
+
+    .why-description{
+
+        font-size:16px;
+    }
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width:768px){
+
+    .why-visit{
+
+        padding:60px 20px;
+    }
+
+    .why-visit h2{
+
+        font-size:30px;
+    }
+
+    .why-description{
+
+        margin-bottom:40px;
+
+        font-size:15px;
+    }
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .stat-card{
+
+        padding:30px 20px;
+    }
+
+    .stat-card h3{
+
+        font-size:34px;
+    }
+
+    .stat-icon{
+
+        font-size:45px;
+    }
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media (max-width:480px){
+
+    .why-visit h2{
+
+        font-size:26px;
+    }
+
+}

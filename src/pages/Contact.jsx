@@ -14,7 +14,7 @@ function Contact() {
 
   const handleSubmit = () => {
 
-    if (!name || !email || !message) {
+    if (!name.trim() || !email.trim() || !message.trim()) {
       alert("Please fill in all fields.");
       return;
     }
@@ -24,6 +24,10 @@ function Contact() {
     setName("");
     setEmail("");
     setMessage("");
+
+    setTimeout(() => {
+      setShowPopup(false);
+    }, 3000);
   };
 
   return (
@@ -43,7 +47,7 @@ function Contact() {
 
         <div className="contact-container">
 
-          {/* Left */}
+          {/* LEFT SIDE */}
 
           <div className="contact-info">
 
@@ -55,17 +59,17 @@ function Contact() {
 
             <div className="info-box">
 
-              <p><b>Location:</b> Chennai, Tamil Nadu</p>
+              <p><b>📍 Location:</b> Chennai, Tamil Nadu</p>
 
-              <p><b>Email:</b> info@tntourism.com</p>
+              <p><b>📧 Email:</b> info@tntourism.com</p>
 
-              <p><b>Phone:</b> +91 98765 43210</p>
+              <p><b>📞 Phone:</b> +91 98765 43210</p>
 
             </div>
 
           </div>
 
-          {/* Right */}
+          {/* RIGHT SIDE */}
 
           <div className="contact-form">
 
@@ -73,21 +77,21 @@ function Contact() {
               type="text"
               placeholder="Your Name"
               value={name}
-              onChange={(e)=>setName(e.target.value)}
+              onChange={(e) => setName(e.target.value)}
             />
 
             <input
               type="email"
               placeholder="Your Email"
               value={email}
-              onChange={(e)=>setEmail(e.target.value)}
+              onChange={(e) => setEmail(e.target.value)}
             />
 
             <textarea
               placeholder="Your Message"
               value={message}
-              onChange={(e)=>setMessage(e.target.value)}
-            />
+              onChange={(e) => setMessage(e.target.value)}
+            ></textarea>
 
             <button onClick={handleSubmit}>
               Send Message
@@ -97,27 +101,30 @@ function Contact() {
 
         </div>
 
+        {/* SUCCESS POPUP */}
+
         {showPopup && (
 
           <div className="popup-overlay">
 
             <div className="popup">
 
-              <div className="success-icon">
-                ✅
+              <div className="success-circle">
+                ✓
               </div>
 
               <h2>Message Sent Successfully!</h2>
 
               <p>
                 Thank you for contacting Tamil Nadu Tourism.
+                <br />
                 We have received your message and will get back to you soon.
               </p>
 
               <button
                 onClick={() => setShowPopup(false)}
               >
-                OK
+                Continue
               </button>
 
             </div>

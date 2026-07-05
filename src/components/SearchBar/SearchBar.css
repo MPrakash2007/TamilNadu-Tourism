@@ -60,3 +60,18 @@
 
     opacity:0.9;
 }
+@media(max-width:768px){
+
+.search-bar{
+
+    flex-direction:column;
+
+    gap:15px;
+}
+
+.search-bar input{
+
+    width:100%;
+}
+
+}

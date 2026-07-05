@@ -89,3 +89,60 @@
 
     background:var(--secondary-color);
 }
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.culture-card{
+
+    width:100%;
+}
+
+.culture-image img{
+
+    height:220px;
+}
+
+.culture-content{
+
+    padding:20px;
+}
+
+.culture-content h3{
+
+    font-size:24px;
+}
+
+.culture-content p{
+
+    font-size:15px;
+}
+
+.culture-content button{
+
+    width:100%;
+
+    padding:13px;
+}
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media(max-width:480px){
+
+.culture-image img{
+
+    height:200px;
+}
+
+.culture-content h3{
+
+    font-size:22px;
+}
+
+}
