@@ -2,37 +2,35 @@ import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { FaBars, FaTimes } from "react-icons/fa";
 
+import logo from "../../assets/images/logo/logo.png";
+
 import "./Navbar.css";
 
 function Navbar() {
-
   const [menuOpen, setMenuOpen] = useState(false);
 
   const closeMenu = () => setMenuOpen(false);
 
   return (
-
     <nav className="navbar">
 
       {/* Logo */}
 
-      <div className="logo">
+      <NavLink to="/" className="logo" onClick={closeMenu}>
 
-        <img src="/logo.png" alt="logo" />
+        <img src={logo} alt="Tamil Nadu Tourism Logo" />
 
         <span>Tamil Nadu Tourism</span>
 
-      </div>
+      </NavLink>
 
-      {/* Mobile Menu Icon */}
+      {/* Mobile Menu */}
 
       <div
         className="menu-icon"
         onClick={() => setMenuOpen(!menuOpen)}
       >
-
         {menuOpen ? <FaTimes /> : <FaBars />}
-
       </div>
 
       {/* Navigation */}
@@ -78,7 +76,6 @@ function Navbar() {
       </ul>
 
     </nav>
-
   );
 }
 

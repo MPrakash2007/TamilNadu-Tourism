@@ -28,7 +28,9 @@
     z-index:1000;
 }
 
-/* Logo */
+/* ===========================
+   LOGO
+=========================== */
 
 .logo{
 
@@ -38,34 +40,40 @@
 
     gap:12px;
 
+    text-decoration:none;
+
+    color:var(--primary-color);
+
     font-size:20px;
 
     font-weight:700;
-
-    color:var(--primary-color);
 }
 
 .logo img{
 
-    width:45px;
+    width:52px;
 
-    height:45px;
+    height:52px;
 
     object-fit:contain;
+
+    display:block;
 }
 
-/* Desktop Navigation */
+.logo span{
+
+    white-space:nowrap;
+}
+
+/* ===========================
+   DESKTOP MENU
+=========================== */
 
 .nav-links{
 
     display:flex;
 
     gap:28px;
-
-    list-style:none;
-}
-
-.nav-links li{
 
     list-style:none;
 }
@@ -110,7 +118,9 @@
     background:var(--primary-color);
 }
 
-/* Mobile Icon */
+/* ===========================
+   MOBILE MENU ICON
+=========================== */
 
 .menu-icon{
 
@@ -124,6 +134,24 @@
 }
 
 /* ===========================
+   TABLET
+=========================== */
+
+@media(max-width:992px){
+
+.navbar{
+
+    padding:0 30px;
+}
+
+.logo span{
+
+    font-size:18px;
+}
+
+}
+
+/* ===========================
    MOBILE
 =========================== */
 
@@ -134,16 +162,16 @@
     padding:0 20px;
 }
 
-.logo span{
-
-    font-size:17px;
-}
-
 .logo img{
 
-    width:38px;
+    width:42px;
 
-    height:38px;
+    height:42px;
+}
+
+.logo span{
+
+    font-size:16px;
 }
 
 .menu-icon{
